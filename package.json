@@ -1,0 +1,13 @@
+{
+  "name": "se-lab-practicals",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Software Engineering Lab practical examples",
+  "scripts": {
+    "lint": "eslint test.js"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0"
+  }
+}
